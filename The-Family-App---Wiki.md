@@ -19,7 +19,7 @@ The Family App intends to provide following feature, and of course they are not 
 1. AngularJS
 2. HTML
 3. CSS
-4. Java Spring Framework
+4. Java Springboot Framework
 ### Back End:
 MySQL (tentatively proposed)
 ### Layered Architecture:
