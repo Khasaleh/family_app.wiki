@@ -41,11 +41,14 @@ Usr_id,
 Usr_name,
 Usr_Calendar_id,
 Usr_Calendar_event_id,
-Usr_Calendar_event_name
+Usr_Calendar_event_name,
+Usr_Calendar_event_date,
+Usr_Calendar_event_time
 }
 }
 `
 
+If the above request is successful, the expected HTTP response is `200` and if failure occurs, the HTTP response `400` [bad response] is expected. 
 ***
 
 ***
@@ -90,6 +93,8 @@ Usr_post_date
 }
 }
 `
+
+If the POST request is successful, HTTP response `201` [created] is expected. Whereas, upon the failure of the request, HTTP request `400` is expected.
 ***
 
 ***
@@ -129,6 +134,8 @@ Poll_id,
 }
 }
 `
+
+Upon the success of the request, `200` is the HTTP response that is expected and, on the failure of the request, `400` is the expected HTTP response.
 ***
 
 ***
@@ -157,3 +164,5 @@ Event_time
 Notif_id
 }
 `
+
+On the success of the request, the expected HTTP response is `201`. While on failure, `400` is the expected response.
