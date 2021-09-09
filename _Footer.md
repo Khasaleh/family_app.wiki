@@ -1,0 +1,12 @@
+UI / UX design 
+
+1. Created mockup page for login, Sign up.
+2. Created mockup page for landing page.
+3. In the first page Sign Up, Log In and Authentication of users.
+4. In the landing page there is a ability to invite more family members to join - using various means like email, Message, Links etc.
+5. There is a Family dashboard in that there is a ability to see Family Calender, Family Daily Topics, Family Location Finder and share pictures and events.
+6. There is a Activity Planner - the family members can plan various activities like shopping, hanging out, dinner etc.
+7. There is a Feature to share news and pictures.
+8. Warning about any criminal activity in the neighborhood.
+9.There is a feature for voting capabilities to choose which restaurant to visit.
+10. There is a Notes option in which  individual can add to do list.
