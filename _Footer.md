@@ -1,7 +1,7 @@
 UI / UX design 
 
-1. Created mockup page for login, Sign up.
-2. Created mockup page for landing page.
+1. page for login, Sign up.
+2. After logging in there is a landing page.
 3. In the first page Sign Up, Log In and Authentication of users.
 4. In the landing page there is a ability to invite more family members to join - using various means like email, Message, Links etc.
 5. There is a Family dashboard in that there is a ability to see Family Calender, Family Daily Topics, Family Location Finder and share pictures and events.
