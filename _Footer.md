@@ -1,5 +1,4 @@
 UI / UX design 
-
 1. page for login, Sign up.
 2. After logging in there is a landing page.
 3. In the first page Sign Up, Log In and Authentication of users.
