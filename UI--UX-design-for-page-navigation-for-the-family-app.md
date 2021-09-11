@@ -10,4 +10,4 @@
 ##### 8. Warning about any criminal activity in the neighborhood.
 ##### 9.There is a feature for voting capabilities to choose which restaurant to visit.
 ##### 10. There is a Notes option in which  individual can add to do list.
-https://github.com/Khasaleh/family_app/blob/main/project_mockups/landing%20page.PNG
+![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/landing%20page.PNG)
