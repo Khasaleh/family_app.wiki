@@ -48,7 +48,14 @@ Usr_Calendar_event_time
 }
 `
 
-If the above request is successful, the expected HTTP response is `200` and if failure occurs, the HTTP response `400` [bad response] is expected. 
+If the above request is successful, the expected HTTP response is `{Status Code: "200", Message: "Calendar updated successfully!"}` and if failure occurs, the response `{
+Status: 400,
+Error : "ERROR_PROCESSING_REQUEST",
+error_message: "We are sorry, at the moment we can’t process your request. 
+Please try again later
+”
+}`
+ is expected. 
 ***
 
 ***
@@ -94,7 +101,9 @@ Usr_post_date
 }
 `
 
-If the POST request is successful, HTTP response `201` [created] is expected. Whereas, upon the failure of the request, HTTP request `400` is expected.
+If the POST request is successful, HTTP response `{Status: "201", Message: "Post created successfully"}` is expected. Whereas, upon the failure of the request, HTTP request `{Status: "400", Error: “ERROR_PROCESSING_REQUEST”,
+error_message:” We are sorry, at the moment we can’t process your request. 
+Please try again later”` is expected.
 ***
 
 ***
@@ -135,7 +144,9 @@ Poll_id,
 }
 `
 
-Upon the success of the request, `200` is the HTTP response that is expected and, on the failure of the request, `400` is the expected HTTP response.
+Upon the success of the request, `{ Status: 200, Message: "Dashboard successfully updated!"` is the HTTP response that is expected and, on the failure of the request, `{Status: "400", Error: “ERROR_PROCESSING_REQUEST”,
+error_message:” We are sorry, at the moment we can’t process your request. 
+Please try again later”` is the expected HTTP response.
 ***
 
 ***
@@ -152,7 +163,7 @@ Notif_id
 
 ***
 ### Type: POST
-### API URL: `/v1/dashboard`
+### API URL: `/v1/notification`
 ### REQUEST
 `{
 Usr_id,
@@ -165,4 +176,6 @@ Notif_id
 }
 `
 
-On the success of the request, the expected HTTP response is `201`. While on failure, `400` is the expected response.
+On the success of the request, the expected HTTP response is `{ Status: 201 Message: "Successfully enabled the notifications!`. While on failure, `{Status: "400", Error: “ERROR_PROCESSING_REQUEST”,
+error_message:” We are sorry, at the moment we can’t process your request. 
+Please try again later”` is the expected response.
