@@ -1,4 +1,3 @@
-![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/Dashboard2.PNG)# UI / UX design 
 ##### 1. Page for login, Sign up.
 ![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/landing%20page.PNG)
 ##### 2. After logging in there is a dashboard page.
