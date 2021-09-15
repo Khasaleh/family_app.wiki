@@ -1,5 +1,5 @@
 ##### 1. Page for login, Sign up.
-![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/landing%20page.PNG)
+![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/logo%20changed.PNG)
 ##### 2. After logging in there is a dashboard page.
 ![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/dashboard%204.PNG?raw=true)
 ##### 3. In the first page Sign Up, Log In and Authentication of users.
