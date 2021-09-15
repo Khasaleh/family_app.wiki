@@ -15,3 +15,16 @@ Calendar management:
 
 ## Use Cases
 ![Calendar Management System](https://github.com/Khasaleh/family_app/blob/cassandra_wiki_imgs/Wiki_Good_Idea_imgs/Use_Cases/Calendar_Management_System.PNG)
+
+# Account Management
+## User Stories
+#### 1.	As a user I want to be able to sign up/log in for the family app, so that, I can enjoy all the features offered by this web app.
+#### 2.	As an admin, I want to be able to invite others to this application, so that, I can stay connected to the people I know.
+#### 3.	As a user, I want to be able to log out of the app, so that, my privacy is maintained.
+#### 4.	As a user, I want to be able to add a profile picture, so that, everyone in the family can see it.
+#### 5.	As a user, I want to be able to change the profile picture, so that, I am satisfied with my profile
+#### 6.	As a user, I want to be able to remove the profile picture, so that, I can satisfy my wish to do so.
+#### 7.	As a user, I want to be able to change the password, so that, my account stays secured.
+#### 8.	As a user, I want to be able to change the login method, i.e., via phone number or e-mail, so that, log in would be an easy and convenient task.
+#### 9.	As a user, I want to be able to turn on/off the notification, so that, I can be notified/ stopped from getting notified every time for an event.
+#### 10.	As a user, I want to be able to mute someone, so that, I will not be bothered.
