@@ -4,6 +4,7 @@
 ![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/dashboard%20%20changed.PNG)
 ##### 3. In the first page Sign Up, Log In and Authentication of users.
 ##### 4. In the landing page there is a ability to invite more family members to join - using various means like email, Message, Links etc.
+![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/Calender.PNG)
 ##### 5. There is a Family dashboard in that there is a ability to see Family Calendar, Family Daily Topics, Family Location Finder and share pictures and events.
 
 ##### 6. There is a Activity Planner - the family members can plan various activities like shopping, hanging out, dinner etc.
