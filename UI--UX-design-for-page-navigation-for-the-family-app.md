@@ -8,6 +8,7 @@
 ##### 5. There is a Family dashboard in that there is a ability to see Family Calendar, Family Daily Topics, Family Location Finder and share pictures and events.
 ![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/share%20image.PNG)
 ##### 6. There is a Activity Planner - the family members can plan various activities like shopping, hanging out, dinner etc.
+![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/Activity%20Centre.PNG)
 ##### 7. There is a Feature to share news and pictures.
 ##### 8. Warning about any criminal activity in the neighborhood.
 ##### 9.There is a feature for voting capabilities to choose which restaurant to visit.
