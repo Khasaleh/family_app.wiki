@@ -6,7 +6,7 @@
 ##### 4. In the dashboard page there is a ability to invite more family members to join - using various means like email, Message, Links etc.
 ![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/Calender.PNG)
 ##### 5. There is a Family dashboard in that there is a ability to see Family Calendar, Family Daily Topics, Family Location Finder and share pictures and events.
-
+![](https://github.com/Khasaleh/family_app/blob/main/project_mockups/share%20image.PNG)
 ##### 6. There is a Activity Planner - the family members can plan various activities like shopping, hanging out, dinner etc.
 ##### 7. There is a Feature to share news and pictures.
 ##### 8. Warning about any criminal activity in the neighborhood.
