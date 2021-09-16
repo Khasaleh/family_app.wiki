@@ -7,7 +7,7 @@ Calendar management:
 #### 3.	As a user, I want to be able to delete the event on my calendar, so that, my family stays updated about my schedule.
 #### 4.	As a user, I want to be able to share my calendar with my family, so that, we can know each other’s availability.
 #### 5.	As a user, I want to “request to share the calendar” to my other family member, so that, I stay updated about their schedule.
-#### 6.	As an admin, I want to add an event for all the members of the family, so that, we can have a family time.
+#### 6.	As an user, I want to add an event for all the members of the family, so that, we can have a family time.
 #### 7.	As a user, I want to able stop sharing my calendar, so that, I can have some privacy when needed.
 #### 8.	As a user, I want to hide a member’s calendar, so that, I can manage my own calendar easily.
 #### 9.	As a user, I want to be able to see all the family members’ schedule side-by-side for the day itself, so that, I can compare everyone’s schedule and come up with a time that is feasible for everyone.
@@ -28,3 +28,22 @@ Calendar management:
 #### 8.	As a user, I want to be able to change the login method, i.e., via phone number or e-mail, so that, log in would be an easy and convenient task.
 #### 9.	As a user, I want to be able to turn on/off the notification, so that, I can be notified/ stopped from getting notified every time for an event.
 #### 10.	As a user, I want to be able to mute someone, so that, I will not be bothered.
+
+## Use Cases
+![Account Management system](https://github.com/Khasaleh/family_app/blob/cassandra_wiki_imgs/Wiki_Good_Idea_imgs/Use_Cases/Account_Management_Sysytem.PNG)
+
+# Navigation Bar
+## User Stories
+#### 1.	As a user, I want have a nice, easily accessible navigation bar which provides me option for calendar that contains all the members’ calendar under the “Calendar” option, so that, I can view all/an individual’s calendar to know about their availability.
+#### 2.	As a user, I want to have an option of “Notes” in the navigation bar, so that, I can have an easy access to notes.
+#### 3.	As a user, I want to have an option for Settings in the navigation bar, so that, I can easily change the account settings
+#### 4.	As a user, I want to have an option for notification, so that, I can turn on/off my notifications.
+#### 5.	As a user, I want to have an option for alerts, so that, I am updated about things going on in my neighborhood.
+#### 6.	As a user, I want to have an option for location, so that, I can easily share/know my location with my family.
+#### 7.	As a user, I want to have an option for decide_restaurant, so that, me and my family can decide which one to pick.
+#### 8.	As a user, I want an option for event in the navigation bar, so that, I can add an event for the family to know about.
+#### 9.	As a user, I want to have an option for log out in the navbar, so that, logging out would be a very easy and convenient task.
+#### 10.	As a user, I want to be able to see all the online members in the navigation bar under heading of online members, so that, I can easily make out who is the available to chat.
+
+## Use Cases
+![Navigation Bar Management](https://github.com/Khasaleh/family_app/blob/cassandra_wiki_imgs/Wiki_Good_Idea_imgs/Use_Cases/Navaigation_Bar_Management_System.PNG)
