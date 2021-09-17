@@ -47,3 +47,17 @@ Calendar management:
 
 ## Use Cases
 ![Navigation Bar Management](https://github.com/Khasaleh/family_app/blob/cassandra_wiki_imgs/Wiki_Good_Idea_imgs/Use_Cases/Navaigation_Bar_Management_System.PNG)
+
+# Chat Management
+## User Stories
+#### 1.	As a user, I want to a chat area, so that, me and my family can share my thoughts with my family
+#### 2.	As a user, I want to be able to share pictures/ documents in the chat area, so that, talking/ explaining/deciding things would be easier.
+#### 3.	As a user, I want to be able to record my voice and send it to my family, so that, when I am tired I don’t have to type in long sentences, instead I can just speak it up.
+#### 4.	As a user I want to be able to type in my messages, so that, I can share my views.
+#### 5.	As a user, I want to have some emojis, so that, I can share my emotions easily.
+#### 6.	As a user, I want an option to change the background theme, so that, I don’t feel bored with just one simple background theme. [we can either keep it just for the individual/ for whole family]
+#### 7.	As a user, I want a feature for history of documents shared, so that, I can later, easily go through the documents/ pictures shared.
+#### 8.	As a user, I want to be able to see the name of the person who shared the post, so that, I have the context of the discussion going on and who said what.
+#### 9.	As a user, I want all the posts to have a time stamp, so that, I can have a perfect sense of when was that topic discussed.
+#### 10. As a user, I want to be able to have conference call, so that, everyone in the family stays updated of all news.
+
