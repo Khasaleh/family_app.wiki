@@ -61,3 +61,8 @@ Calendar management:
 #### 9.	As a user, I want all the posts to have a time stamp, so that, I can have a perfect sense of when was that topic discussed.
 #### 10. As a user, I want to be able to have conference call, so that, everyone in the family stays updated of all news.
 
+# Alert Management System
+## User Stories
+#### 1.	As a user, I want to get alert of any criminal activities going on, so that, I can stay aware of any neighborhood.
+#### 2. As a user, I want to be able to turn on/off the alert updates, so that, I don’t get distracted from the important work I am doing.
+
