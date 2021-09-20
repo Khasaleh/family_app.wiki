@@ -66,3 +66,10 @@ Calendar management:
 #### 1.	As a user, I want to get alert of any criminal activities going on, so that, I can stay aware of any neighborhood.
 #### 2. As a user, I want to be able to turn on/off the alert updates, so that, I don’t get distracted from the important work I am doing.
 
+# Notes Management System
+## User Stories
+#### 1.	As a user, I want to be able to add notes, so that, I can later keep a check of those when needed.
+#### 2. As a user, I want to be able to share my notes with my family, so that, the household or other tasks could be managed easily.
+#### 3. As a user, I want to be able to edit/delete the notes, so that, I can manage my to do tasks.
+
+
