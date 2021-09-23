@@ -82,5 +82,9 @@ Calendar management:
 #### 6.	As a user, I want my events to be connected with my calendar, so that, I don’t forget/miss important meetings/events.
 #### 7.	As a user, I want to be able to get the notification about the events as a reminder, so that, I don’t miss those events.
 
-
-
+# Dashboard Management System
+## User Stories
+#### 1.	As a user, I want a navigation bar which can be expanded/collapsed, so that, my dashboard stays organized.
+#### 2.	As a user, I want an option on top right for account settings [log out, security, settings], so that, accessing those settings would be easy.
+#### 3.	As a user, I want a chat area, so that family stays connected.
+#### 4.	As a user, I want an option shared media, so that, accessing shared media/documents is easy.
