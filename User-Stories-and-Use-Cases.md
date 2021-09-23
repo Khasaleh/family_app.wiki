@@ -72,4 +72,15 @@ Calendar management:
 #### 2. As a user, I want to be able to share my notes with my family, so that, the household or other tasks could be managed easily.
 #### 3. As a user, I want to be able to edit/delete the notes, so that, I can manage my to do tasks.
 
+# Events Management System
+## User Stories
+#### 1.	As a user, I want to be able to add an event on my calendar, so that, my family stays updated of my schedule.
+#### 2.	As a user, I want to be able to share the events with my family, so that, we can celebrate together.
+#### 3.	As a user, I want to be able to modify the event, so that, my family stays updated.
+#### 4.	As a user, I want to be able to set my private events, so that, my personal schedule stays private.
+#### 5.	As a user, I want to be able to delete the events, so that, there will not be any confusions about the events.
+#### 6.	As a user, I want my events to be connected with my calendar, so that, I don’t forget/miss important meetings/events.
+#### 7.	As a user, I want to be able to get the notification about the events as a reminder, so that, I don’t miss those events.
+
+
 
