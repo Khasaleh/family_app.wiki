@@ -102,3 +102,9 @@ Calendar management:
 #### 1.	As a new user, I want a button for sign-up on the - login page which appears by a default page, so that, I can easily create my account.
 #### 2.	As a user, I want to have a user-friendly form for sign up, so that, entering my information or setting up the credentials would not be a confusing task.
 
+# Invitation Management System
+## User Stories
+#### 1.	As a user, I want to have a link for invite family members, so that, I can copy the link and send to my family members to invite them to the app `Fazeal`.
+#### 2.	As a user, I want to have a feature of sharing the invite via e-mail, so that, I don’t have to go through the hassle of coping the invitation every time I want to invite someone.
+#### 3.	As a user, I want to have a feature of inviting someone via sms, so that, I don’t have to through the inconvenience process of entering e-mail or copying the link every time I want to invite someone.
+
