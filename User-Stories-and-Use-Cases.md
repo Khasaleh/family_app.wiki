@@ -88,3 +88,11 @@ Calendar management:
 #### 2.	As a user, I want an option on top right for account settings [log out, security, settings], so that, accessing those settings would be easy.
 #### 3.	As a user, I want a chat area, so that family stays connected.
 #### 4.	As a user, I want an option shared media, so that, accessing shared media/documents is easy.
+
+# Login Management
+## User Stories
+#### 1.	As a user, I want to land on a page for login by default, so that, logging in is an easy task.
+#### 2.	As a user, I want to be able to enter the credentials (my unique) for my account to log in, so that, the security of my account is maintained.
+#### 3.	As a user, I want an option of forgot password, so that, if I forget my password, I can have a way to either enter my e-mail/phone and gain back the access to my account.
+#### 4.	As a user, I want a user-friendly interface, so that, I can have a clear picture of what to click/enter and where exactly.
+
