@@ -95,4 +95,10 @@ Calendar management:
 #### 2.	As a user, I want to be able to enter the credentials (my unique) for my account to log in, so that, the security of my account is maintained.
 #### 3.	As a user, I want an option of forgot password, so that, if I forget my password, I can have a way to either enter my e-mail/phone and gain back the access to my account.
 #### 4.	As a user, I want a user-friendly interface, so that, I can have a clear picture of what to click/enter and where exactly.
+#### 5.	As a user, I want an option of Remember me, so that, I don’t have to enter my credentials every single time I want to log in.
+
+# Sign-up / Account Creation Management System
+## User Stories
+#### 1.	As a new user, I want a button for sign-up on the - login page which appears by a default page, so that, I can easily create my account.
+#### 2.	As a user, I want to have a user-friendly form for sign up, so that, entering my information or setting up the credentials would not be a confusing task.
 
