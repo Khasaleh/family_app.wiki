@@ -106,5 +106,36 @@ Calendar management:
 ## User Stories
 #### 1.	As a user, I want to have a link for invite family members, so that, I can copy the link and send to my family members to invite them to the app `Fazeal`.
 #### 2.	As a user, I want to have a feature of sharing the invite via e-mail, so that, I don’t have to go through the hassle of coping the invitation every time I want to invite someone.
-#### 3.	As a user, I want to have a feature of inviting someone via sms, so that, I don’t have to through the inconvenience process of entering e-mail or copying the link every time I want to invite someone.
+#### 3.	As a user, I want to have a feature of inviting someone via SMS, so that, I don’t have to through the inconvenience process of entering e-mail or copying the link every time I want to invite someone.
+
+# Voting and Poll Management
+## User Stories
+#### 1.	As a user, I want to be able to create a poll, so that, I, along with my family can come to a conclusion.
+#### 2.	As a user I want to be able to add at least 2 options for poll, so that, we can include all the choices for a particular discussion/ topic and come to a conclusion.
+#### 3.	As a user, I want to be able to see the number of people selecting a particular option, so that, I can decide which option to go with.
+#### 4.	As a user, I want the poll to be accessed by all the members of my family, so that, every member can add their choice.
+#### 5.	As a user, I want the poll to be active for 1 day, so that, everyone gets chance to participate.
+
+# Location Management
+## User Stories
+#### 1.	As a user, I want to be able to share my location to my family members, so that, my family stays updated of my current location.
+#### 2.	As a user, I want to be able to find restaurants near me, so that, me and my family can have nice family dinner.
+#### 3.	As a user, I want to be able to see the reviews the selected restaurant, so that, I can better decide whether to try their service or not.
+#### 4.	As a user, I want to be able to see if there are any popular place near me, so that, I too can enjoy the best of my surrounding.
+#### 5.	As a user, I want to be able to check the location shared with me, so that, I too can stay updated of my family members’ location.
+
+# Awareness about criminal activities.
+## User Stories
+#### 1.	As a user, I want to be able to get notified about any criminal activities near me, so that, I can stay aware of my surroundings.
+#### 2.	As a user, I want to be able to see my area as well as my near by area on map with highlighting the areas with crime rates (low, medium or high), so that, I can decide whether to change my current location.
+#### 3.	As a user, I want to be able to turn on/off the notifications about criminal activities, so that, I am not disturbed during my meeting hours.
+
+# Weather alert management system
+## User Stories
+#### 1.	As a user, I want to be able to get notified about the life-threatening weather situations, so that, I can reach a safe spot in time.
+#### 2.	As a user, I want to be able to see the weather forecast for the day, so that, I stay ready according to the weather.
+#### 3.	As a user, I want to be able to turn on/off the notification of the weather alerts, so that, I am not bothered.
+#### 4.	As a user, I want to be able to see the temperature with the weather forecast, so that, I can make arrangements accordingly. 
+
+
 
