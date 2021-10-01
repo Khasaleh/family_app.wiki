@@ -1,4 +1,6 @@
-To make the family app running on local, clone 3 repos
+To make the family app running on local, clone 3 repos:
+
+# Python Setup
 
 Setup Python server (git repo - https://github.com/Khasaleh/family_app_python)
 
@@ -14,6 +16,8 @@ pip install <library Name> which is missing (just when PIL is coming use pip ins
 
 to run the server use python flask_app.py.
 
+
+# Springboot Setup
 Setup springboot microservice (git repo - https://github.com/Khasaleh/family_app_code )
 
 Install MYSQL (and create a schema to link set root password to update “application.properites” file with the schema, user, pass for db.
@@ -24,6 +28,8 @@ clone repo
 
 start the microservice (auto create DB tables and default roles inserted, default Admin use will be updated later to be generated at the first run).
 
+
+# Angular Setup
 Setup Angular (https://github.com/Khasaleh/family_app_angular )
 
 Install NodeJs from nodejs.org
