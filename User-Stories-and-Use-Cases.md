@@ -59,7 +59,10 @@ Calendar management:
 #### 7.	As a user, I want a feature for history of documents shared, so that, I can later, easily go through the documents/ pictures shared.
 #### 8.	As a user, I want to be able to see the name of the person who shared the post, so that, I have the context of the discussion going on and who said what.
 #### 9.	As a user, I want all the posts to have a time stamp, so that, I can have a perfect sense of when was that topic discussed.
-#### 10. As a user, I want to be able to have conference call, so that, everyone in the family stays updated of all news.
+
+## Use Cases
+![Use Cases for Chat Management System](https://github.com/Khasaleh/family_app/blob/usecase_diagrams/images_for_wiki/Usecases/ChatManagement.PNG)
+
 
 # Alert Management System
 ## User Stories
